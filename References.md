@@ -1,4 +1,7 @@
-
+- Other repos
+  * https://github.com/davidbrochart/uarray
+  * https://github.com/saulshanabrook/moa
+  * https://github.com/hameerabbasi/arrayish
 - [NEP 18 — A dispatch mechanism for NumPy’s high level array functions](http://www.numpy.org/neps/nep-0018-array-function-protocol.html)
 
 - [[Numpy-discussion] Proposal to accept NEP-18, __array_function__ protocol](https://mail.python.org/pipermail/numpy-discussion/2018-August/078578.html)
