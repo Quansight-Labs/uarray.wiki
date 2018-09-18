@@ -14,7 +14,9 @@
 
 - [Massiv: Efficient Haskell Arrays featuring Parallel computation](https://github.com/lehins/massiv)
 
-- [Effective data parallel computation using the Psi calculus](https://paperpile.com/app/p/ad22b033-10cc-0f45-8c1d-05014496baee) 
+- Lenore Mullin 
+  - [A Mathematics of Arrays](https://paperpile.com/app/p/5de098dd-606d-0124-a25d-db5309f99394)
+  - [Effective data parallel computation using the Psi calculus](https://paperpile.com/app/p/ad22b033-10cc-0f45-8c1d-05014496baee) 
 
 - MatchPy, pattern matching
   - [Python library](https://github.com/HPAC/matchpy)
