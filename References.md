@@ -3,6 +3,10 @@
   * https://github.com/saulshanabrook/moa
   * https://github.com/hameerabbasi/arrayish
   * https://github.com/mrocklin/symbolic-array
+  * https://github.com/coneoproject/COFFEE
+  * https://github.com/cornellius-gp/gpytorch/blob/01cf8a298fc53fb77d30ee649fbac6cb8c54826e/gpytorch/lazy/lazy_tensor.py#L16
+
+
 - [NEP 18 — A dispatch mechanism for NumPy’s high level array functions](http://www.numpy.org/neps/nep-0018-array-function-protocol.html)
 
 - [[Numpy-discussion] Proposal to accept NEP-18, __array_function__ protocol](https://mail.python.org/pipermail/numpy-discussion/2018-August/078578.html)
