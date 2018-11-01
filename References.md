@@ -5,6 +5,7 @@
   * https://github.com/mrocklin/symbolic-array
   * https://github.com/coneoproject/COFFEE
   * https://github.com/cornellius-gp/gpytorch/blob/01cf8a298fc53fb77d30ee649fbac6cb8c54826e/gpytorch/lazy/lazy_tensor.py#L16
+  * http://tensorly.org/stable/home.html
 
 
 - [NEP 18 — A dispatch mechanism for NumPy’s high level array functions](http://www.numpy.org/neps/nep-0018-array-function-protocol.html)
