@@ -1,4 +1,8 @@
 ## 2018.11.02 David - Saul Call
+Conclusion: I should specify how this Meta system works. What is required to define things correctly.
+
+Category theory might yield helpful names.
+
 
 declared categories
 
