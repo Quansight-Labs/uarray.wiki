@@ -1,3 +1,38 @@
+## 2018.11.02 David - Saul Call
+
+declared categories
+
+you must define functions over these
+
+What i am doing
+
+build general functor mapping between python expressions and backends
+
+intermediate category that we transform python into
+
+run that through functor to get target representation
+
+category of categories: registry
+
+replacement rule = functor
+
+
+Category A
+
+
+Category A'
+In space A:
+    
+    f(a) = g(b)
+
+then
+
+f(a) = g(b) in category b
+
+natural transformation
+
+forgetful functor
+
 ## 2018.10.26 Travis - Saul call
 
 * Looked at Numpy compilation example https://github.com/Quansight-Labs/uarray/blob/1ee8fa32389f4ee8d41a43ba5ad2c74f2c7402e0/uarray/NumPy%20Compat.ipynb
