@@ -1,3 +1,24 @@
+## 2018.11.08 Weekly Call
+
+### Saul's update
+Last week, I was working on compiling uarray to Python AST. I made enough progress with this to get some example working. 
+* overview https://github.com/Quansight-Labs/uarray/blob/master/uarray/NumPy%20Compat.ipynb
+* adding reverse https://github.com/Quansight-Labs/uarray/blob/master/uarray/2018.11.02%20Adding%20Reverse.ipynb
+
+This past week, I have been working on making the system easier to develop on. Work is active in this PR https://github.com/Quansight-Labs/uarray/pull/33
+
+* Adding tutorial to readme for MatchPy and our usage of it
+* Thinking about the "categories" of operations, describing those, and being able to type matchpy operations
+  using Python's typing so that we have can have compile time verification that we are composing things correctly
+* Adding `replace_scan` function to give iterable to all replacements on expressions
+* Renaming operations according to more math-ey (lambda calculus) terms so that they are distinct from Python concepts
+* I also did some background reading on "Compiling to Categories" (http://conal.net/papers/compiling-to-categories/) which I think is parallel to our work. They compile haskell code to FPGA. 
+
+
+
+Once all that is done, I plan to continue work on inner and outer product, making some examples showing their replacement and understanding their execution in other forms. That's my goal to have these examples for the talk next week. 
+ 
+
 ## 2018.11.02 David - Saul Call
 Conclusion: I should specify how this Meta system works. What is required to define things correctly.
 
