@@ -1,3 +1,26 @@
+## 2018.11.08 David - Saul call
+We really have three levels of systems, from low level to high level:
+
+* `./uarray/machinary.py`: base algebra/replacement system  (currently using pattern matching with matchpy for this)
+* `./uarray/core.py`: categories/types in the algebra (these are things like Arrays, callables, contents, AST statements)
+* `./uarray/moa.py`: Mathematics of arrays algebra
+* `./uarray/ast.py`: compiling to backend algebra. right now we just have one for Python ASTs
+
+
+We want a nice beautiful structure exposed, but we also need release valves at every level, when we need to break that for practical purposes. Right now, I am working on using Python mypy typing to harden this structure and precisely define the `core` and so on top of that `moa` and `ast`. But, in the end that is just a compile time understanding of what is going on for the developer to know what is allowed where. Under the covers, you can always slip down to "raw" matchpy finagling if need be.
+
+For example, this is how we define the `Sequence` matchpy operation now:
+
+```python
+@operation
+def Sequence(length: CContent, getitem: CGetitem) -> CArray:
+    ...
+```
+
+It is typed properly so that when you compose it, it checks to make sure it's args are the rights categories.
+
+
+
 ## 2018.11.08 Weekly Call
 
 ### Saul's update
