@@ -26,8 +26,7 @@ SciPy is the API
 
 Cupy can be a backend
 
-Data scientists are not target, but we need buy in.
-You can write things and get it faster and run on anything. 
+"You can write things and get it faster and run on anything." is the carrot. end result is we move to a world where we can reuse work more easily and allow greater interop.
 
 How do we show reduction?
 
