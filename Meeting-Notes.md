@@ -1,4 +1,48 @@
+## 2018.11.09 Travis David Saul call
+
+High level way: Everything is high level, non machine specific.
+
+You can imagine a factory that takes high level syntax and produces bits that executes.
+
+But this is a hard concept, since we have many users acting at different levels.
+
+So today we need lots of language and lots of compilers and how do they work together?
+
+The real world is we have runtime interpreter layers. Where we compile to graph/AST and that ends up being interpreted. 
+
+The runtime right now is ad hoc. Crazy scientists went out and built some objects, then built some functions and we end up with a runtime.
+
+So in an ideal setting we define a nice crystalline structure. We need to support edge cases. So we need to have lots of escape hatches and lay breadcrumbs, to let these things connect. 
+
+So everything may not be complete, but we can have parts of it that are. We need something to put together these different parts and snap them together.
+
+The use case is we want to enable pydata libraries to have an interface than code to that doesn't restrict them to implementations. 
+
+We need python level API as well C level API.  
+
+Release series of modules. `ulinalg` `ustats` `upoly` `ufft`
+
+SciPy is the API
+
+Cupy can be a backend
+
+Data scientists are not target, but we need buy in.
+You can write things and get it faster and run on anything. 
+
+How do we show reduction?
+
+Calculated matrices: https://jacobgil.github.io/deeplearning/tensor-decompositions-deep-learning use uarray for this
+
+
+TODO:
+
+* for talk: 
+* uarray: 
+* xnd: 
+
+
 ## 2018.11.08 David - Saul call
+
 We really have three levels of systems, from low level to high level:
 
 * `./uarray/machinary.py`: base algebra/replacement system  (currently using pattern matching with matchpy for this)
