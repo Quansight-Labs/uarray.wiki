@@ -36,9 +36,12 @@ Calculated matrices: https://jacobgil.github.io/deeplearning/tensor-decompositio
 
 TODO:
 
-* for talk: 
-* uarray: 
-* xnd: 
+* for talk:
+  * Inner/outer product reduction example
+* uarray:
+  * Clarify high level goal -> build scipy/numpy compat modules thatt support differentt backends
+* xnd
+  * None
 
 
 ## 2018.11.08 David - Saul call
