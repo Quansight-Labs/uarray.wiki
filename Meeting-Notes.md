@@ -1,3 +1,12 @@
+## 2018.11.10  Saul Notes
+
+How to represent dataframe? We need primitives to get this like struct. Struct can be thought of as list but with labels. So instead of `Sequence(length, getitem)` you have a `Mapping`, which has `keys()`... 
+
+
+So how do we represent this? If we have some mapping form, we also need to register that is a Sequence/array type. Sort of like how we have different forms but all have `Initializer`.  
+
+This speaks to having better names. Look to category theory to help us here instead of relying on Python. 
+
 ## 2018.11.09 Travis David Saul call
 
 High level way: Everything is high level, non machine specific.
