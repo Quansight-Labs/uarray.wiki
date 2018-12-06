@@ -1,3 +1,24 @@
+## 2018.12.06 Team meeting
+
+### Saul's notes
+*  Paper is in!!
+*  Lenore is pursuing research on arrays of arrays
+*  Lenore would like to give some background on her experience building this type of system over the next month or so
+*  New people will come into work on this and they will have to get up to speed quickly. We need material to help educate people as they come in
+*  Outline of material lenore would like to teach:
+    *  Given algorithm
+    * express in MoA
+    * derive
+    * build ONF
+    * predict performance based on machine
+    * compare to other optimizing compilers
+* Pearu: We all have different backgrounds less. We should be able to do understand very basic definitions in the same way. Should provide these strict math definitions. 
+  * Give order of papers to read
+* DNF: Just the math, AST simplified
+* ONF: How to implement optimally, how to scale it properly based on hardware
+* Chris: Going over examples has been very helpful to understand MoA.
+* Lenore: Current uarray work is prototype. We need to reformulate all of it with more group consensus on how to implement it.
+
 ## 2018.11.10  Saul Notes
 
 How to represent dataframe? We need primitives to get this like struct. Struct can be thought of as list but with labels. So instead of `Sequence(length, getitem)` you have a `Mapping`, which has `keys()`... 
