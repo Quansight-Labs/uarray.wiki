@@ -1,3 +1,28 @@
+## 2018.12.11 Development meeting
+
+This call is independent of Mathematics of Arrays work, to focus on implementation. 
+
+Should this call be held in the open? Yes. 
+
+For the array interface compatibility, it should probably coexist with the current approach: https://github.com/Quansight-Labs/uarray/pull/76
+
+
+Should we have concat be a primary operator? If the goal is to avoid having conditional statement, to make things simpler, we could make concat not reduce down in the ONF. We could also have some sense of partial functions generate multiply loops, like is done in the current C compiler:
+
+see this function in the [psi compiler](https://saulshanabrook.github.io/psi-compiler/src/) 
+
+```
+test(array A^2 <5 4>, array C^2 <4 6>)
+{
+  const array B^2 <2 4>=<1 2 3 4 1 2 3 4>;
+
+  A=B cat (<1 2> drop C);
+}
+```
+
+Chris added [graph visualizations](https://github.com/Quansight-Labs/uarray/pull/75) for the ASTs and [a MoA parser](https://github.com/Quansight-Labs/uarray/pull/74).
+
+
 ## 2018.12.06 Team meeting
 
 ### Saul's notes
