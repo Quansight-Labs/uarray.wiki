@@ -23,6 +23,11 @@ test(array A^2 <5 4>, array C^2 <4 6>)
 Chris added [graph visualizations](https://github.com/Quansight-Labs/uarray/pull/75) for the ASTs and [a MoA parser](https://github.com/Quansight-Labs/uarray/pull/74).
 
 
+### Next steps
+* Come up with plan for what we want to achieve during next meeting
+* Come up with some use cases on slack
+
+
 ## 2018.12.06 Team meeting
 
 ### Saul's notes
