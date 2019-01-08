@@ -1,3 +1,52 @@
+## 2019.01.08 Development Meeting
+
+Hameer wrote up a design doc: https://github.com/Quansight-Labs/uarray/blob/master/docs/index.rst
+### Hameer explanation of it 
+Dictionary of backends. Registering them would register event handlers to backend.
+
+Strict rules: shapes are tuple of indices. Getitem always takes integer.
+
+ua.backend only affects creation routines. Dispatching only takes place based on types.
+
+`del` x to remove it. Maybe look at locals to see what should be kept around.
+
+All you need for computation is getitem, setitem, or construct.
+
+
+Ragged arrays? ua_shape returns None if dimension is jagged. 
+
+Sparse arrays? Don't define setitem. Would define custom implementations of other things.
+
+Pearu: User should be able to define backends to try.
+Have different layers of implementations so that we can select different backends.
+
+Pearu: Small vs large arrays, different contexts. Maybe have costs associated?
+
+Maybe arbitrary dispatching function...
+
+User should be able to choose. Maybe they should specify list of backends.
+
+Ragged arrays?? Let's just make a new shape method for ragged arrays. don't overload existing shape
+We need to understand more algorithms and descriptions of ragged arrays.
+
+### Sauls's design doc: https://github.com/Quansight-Labs/uarray/blob/master/docs/design_doc.rst
+
+
+Use case for Dask? 
+
+In `with` statement use this particular replacement...
+
+What order do we want? Want things to correspond constraints. When we have
+multiple how do we decide?
+
+Most specific wins? Throw an error and make the user choose.
+
+Match against subclasses against base classes. 
+
+What takes precedence when?
+
+Context manager? global?
+
 ## 2018.12.11 Development meeting
 
 This call is independent of Mathematics of Arrays work, to focus on implementation. 
